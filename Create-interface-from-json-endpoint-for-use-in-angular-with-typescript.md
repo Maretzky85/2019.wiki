@@ -2,6 +2,7 @@
 * use the new one: [jsontots](http://www.jsontots.com/)
 You will get something like:
 ````ts
+//You must add export in root interface, or it will not work.
 export interface RootObject {
   code: number;
   status: string;
