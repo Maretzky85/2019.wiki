@@ -23,7 +23,7 @@ interface Data {
 ````
 Just save it as comicsResponseInterface.ts
 * create a class implementing that interface
-import { Comics } from 'comicsResponseInterface';
+* import { Comics } from 'comicsResponseInterface';
 
 ````ts
   loadComicData() {
