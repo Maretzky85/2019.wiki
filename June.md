@@ -7,3 +7,6 @@ https://vitux.com/install-and-configure-wildfly-jboss-on-ubuntu/
 
 Angular Authentication with tokens with HttpInterceptors
 https://ryanchenkie.com/angular-authentication-using-the-http-client-and-http-interceptors
+
+Nginx reverse proxy and adding SSL cert for sites:
+https://www.digitalocean.com/community/tutorials/how-to-set-up-let-s-encrypt-with-nginx-server-blocks-on-ubuntu-16-04
