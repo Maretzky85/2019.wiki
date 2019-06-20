@@ -10,3 +10,6 @@ https://ryanchenkie.com/angular-authentication-using-the-http-client-and-http-in
 
 Nginx reverse proxy and adding SSL cert for sites:
 https://www.digitalocean.com/community/tutorials/how-to-set-up-let-s-encrypt-with-nginx-server-blocks-on-ubuntu-16-04
+
+How to get user name in spring MVC if SpringSecurity is enabled globally:
+https://dzone.com/articles/how-to-get-current-logged-in-username-in-spring-se
