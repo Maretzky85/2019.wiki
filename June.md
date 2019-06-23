@@ -13,3 +13,6 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-let-s-encrypt-wit
 
 How to get user name in spring MVC if SpringSecurity is enabled globally:
 https://dzone.com/articles/how-to-get-current-logged-in-username-in-spring-se
+
+How to Auditing in Spring:
+https://www.javaguides.net/2018/09/spring-data-jpa-auditing-with-spring-boot2-and-mysql-example.html
