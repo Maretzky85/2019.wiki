@@ -17,3 +17,6 @@ https://dzone.com/articles/how-to-get-current-logged-in-username-in-spring-se
 How to Auditing in Spring:
 https://www.javaguides.net/2018/09/spring-data-jpa-auditing-with-spring-boot2-and-mysql-example.html
 https://docs.spring.io/spring-data/jpa/docs/1.7.0.DATAJPA-580-SNAPSHOT/reference/html/auditing.html
+
+Adding swipe in Angular without HammerJS:
+https://stackoverflow.com/questions/42592156/what-is-the-best-way-to-implement-swipe-navigation-in-angular-2
