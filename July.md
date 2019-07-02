@@ -5,3 +5,9 @@ https://www.tutorialspoint.com/spring_boot/spring_boot_rest_controller_unit_test
 Basics of testing with Mockito
 
 https://dzone.com/articles/spring-boot-unit-testing-and-mocking-with-mockito
+
+How to Set up H2 DB for testing
+
+https://www.springboottutorial.com/spring-boot-and-h2-in-memory-database
+
+https://stackoverflow.com/questions/53803780/tests-in-spring-boot-with-database-h2
