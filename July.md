@@ -11,3 +11,6 @@ How to Set up H2 DB for testing
 https://www.springboottutorial.com/spring-boot-and-h2-in-memory-database
 
 https://stackoverflow.com/questions/53803780/tests-in-spring-boot-with-database-h2
+
+ErrorHandling in Spring
+https://spring.io/blog/2013/11/01/exception-handling-in-spring-mvc
