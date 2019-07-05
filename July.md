@@ -21,3 +21,9 @@ Projections
 https://docs.spring.io/spring-data/jpa/docs/current/reference/html/#projections
 
 https://www.baeldung.com/spring-data-rest-projections-excerpts
+
+CI
+
+https://blog.frankel.ch/travis-ci-tutorial-for-java-projects/
+
+https://docs.travis-ci.com/user/languages/java/
