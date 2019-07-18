@@ -27,3 +27,7 @@ CI
 https://blog.frankel.ch/travis-ci-tutorial-for-java-projects/
 
 https://docs.travis-ci.com/user/languages/java/
+
+Angular popular questions with answers
+
+https://www.freecodecamp.org/news/48-answers-on-stack-overflow-to-the-most-popular-angular-questions-52f9eb430ab0/
