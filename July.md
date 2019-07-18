@@ -31,3 +31,7 @@ https://docs.travis-ci.com/user/languages/java/
 Angular popular questions with answers
 
 https://www.freecodecamp.org/news/48-answers-on-stack-overflow-to-the-most-popular-angular-questions-52f9eb430ab0/
+
+Angular: Bad Practices
+
+https://codeburst.io/angular-bad-practices-eab0e594ce92
