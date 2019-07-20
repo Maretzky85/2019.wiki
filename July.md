@@ -35,3 +35,11 @@ https://www.freecodecamp.org/news/48-answers-on-stack-overflow-to-the-most-popul
 Angular: Bad Practices
 
 https://codeburst.io/angular-bad-practices-eab0e594ce92
+
+Angular Window provider - the right Way
+
+https://brianflove.com/2018/01/11/angular-window-provider/
+
+Angular - infinite scroller with observable
+
+https://blog.strongbrew.io/infinite-scroll-with-rxjs-and-angular2/
