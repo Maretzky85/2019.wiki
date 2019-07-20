@@ -43,3 +43,7 @@ https://brianflove.com/2018/01/11/angular-window-provider/
 Angular - infinite scroller with observable
 
 https://blog.strongbrew.io/infinite-scroll-with-rxjs-and-angular2/
+
+Angular Lazy loading apps:
+
+https://houssein.me/progressive-angular-applications-2#lazy-loading
