@@ -51,3 +51,7 @@ https://houssein.me/progressive-angular-applications-2#lazy-loading
 Angular - registering event on document
 
 https://juristr.com/blog/2016/09/ng2-event-registration-document/
+
+Spring Projections with examples:
+
+https://www.bluemagma.be/2018/10/content-negotiation-with-spring-data-jpa-projections/
