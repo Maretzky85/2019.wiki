@@ -67,3 +67,7 @@ https://www.webfoobar.com/node/53
 
 
 sudo zcat -f /var/log/nginx/error.* | goaccess --log-format='%d %t [%^] %^#%^: %^ %^ %^ %^ (%^), %^: %h, %^: %^, %^: "%r", %^: %^, %^: %R' --date-format='%Y/%m/%d'
+
+Speed up Angular app loading
+
+https://tech.fleka.me/angular-initial-render-speed-and-above-the-fold-content-daaffc6df38d
