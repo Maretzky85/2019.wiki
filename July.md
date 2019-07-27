@@ -61,3 +61,6 @@ fail2ban with nginx security
 https://www.digitalocean.com/community/tutorials/how-to-protect-an-nginx-server-with-fail2ban-on-ubuntu-14-04
 
 https://github.com/mariusv/nginx-badbot-blocker/issues/157
+
+how to setup goaccess to save logs to file
+https://www.webfoobar.com/node/53
