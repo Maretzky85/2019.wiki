@@ -65,6 +65,5 @@ https://github.com/mariusv/nginx-badbot-blocker/issues/157
 how to setup goaccess to save logs to file
 https://www.webfoobar.com/node/53
 
-'''
+
 sudo zcat -f /var/log/nginx/error.* | goaccess --log-format='%d %t [%^] %^#%^: %^ %^ %^ %^ (%^), %^: %h, %^: %^, %^: "%r", %^: %^, %^: %R' --date-format='%Y/%m/%d'
-'''
