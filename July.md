@@ -55,3 +55,9 @@ https://juristr.com/blog/2016/09/ng2-event-registration-document/
 Spring Projections with examples:
 
 https://www.bluemagma.be/2018/10/content-negotiation-with-spring-data-jpa-projections/
+
+fail2ban with nginx security
+
+https://www.digitalocean.com/community/tutorials/how-to-protect-an-nginx-server-with-fail2ban-on-ubuntu-14-04
+
+https://github.com/mariusv/nginx-badbot-blocker/issues/157
