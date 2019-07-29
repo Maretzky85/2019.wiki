@@ -71,3 +71,7 @@ sudo zcat -f /var/log/nginx/error.* | goaccess --log-format='%d %t [%^] %^#%^: %
 Speed up Angular app loading
 
 https://tech.fleka.me/angular-initial-render-speed-and-above-the-fold-content-daaffc6df38d
+
+Nginx rate limiting
+
+https://www.nginx.com/blog/rate-limiting-nginx/
